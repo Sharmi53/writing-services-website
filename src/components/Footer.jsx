@@ -66,26 +66,6 @@ export default function Footer({ onOpenAdmin }) {
             </li>
           </ul>
         </div>
-
-        <div className="footer__col">
-          <h4>Service Categories</h4>
-          <ul>
-            {categories.map((cat) => (
-              <li key={cat.id}>
-                <a
-                  href="#services"
-                  onClick={(e) => {
-                    e.preventDefault();
-                    scrollTo('services');
-                  }}
-                >
-                  {cat.name}
-                </a>
-              </li>
-            ))}
-          </ul>
-        </div>
-
         <div className="footer__col">
           <h4>Contact Details</h4>
           <ul className="footer__contact-list">

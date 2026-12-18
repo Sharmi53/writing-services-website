@@ -61,17 +61,6 @@ export default function Footer({ onOpenAdmin }) {
                   scrollTo('services');
                 }}
               >
-                Our Services
-              </a>
-            </li>
-            <li>
-              <a
-                href="#contact"
-                onClick={(e) => {
-                  e.preventDefault();
-                  scrollTo('contact');
-                }}
-              >
                 Contact Us
               </a>
             </li>
